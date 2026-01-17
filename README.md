@@ -5,8 +5,8 @@ This project replicates the core layout of Instagram, including the **top naviga
 
 ---
 
-## 🔥 Live Preview
-👉 https://your-live-demo-link
+## 🔥 screnshot Preview
+👉![image url](https://github.com/Divanshugaur001/SocialMedia-Homepage/blob/db2bdab82d9766d28bda11e02698ebaa85c5a01c/Screenshot%20(10).png)
 
 ---
 
